@@ -1,5 +1,6 @@
 we have two channels on irc : 
 
+### IRC :
 #7rnx on irc.freenode.net
 #7rnx on irc.anynet.org
 
